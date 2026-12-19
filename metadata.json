@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI",
+  "description": "A lightweight, professional AI chatbot powered by Gemini Flash with session context and a dark glassmorphism interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
