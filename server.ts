@@ -27,4 +27,10 @@ app.post('/api/chat', async (req, res) => {
     res.status(status).json({ error: status === 429 ? 'Rate limit reached. Please wait a moment and try again.' : status === 401 || status === 403 ? 'API key is invalid or unauthorized. Please check Settings > Secrets.' : 'Unable to reach Nova AI right now. Please try again.' });
   }
 });
-app.listen(3000, '0.0.0.0', () => console.log('Nova AI listening on http://localhost:3000'));
+app.use(express.static('dist'));
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Nova AI running on port ${PORT}`);
+});
